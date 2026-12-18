@@ -1,0 +1,9 @@
+node_modules/
+test/*.png
+test/*.pdf
+test/*.zip
+test/*.xlsx
+test/recalc/
+deploy/
+*.pdf
+*.xlsx
